@@ -9,6 +9,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from sklearn.datasets import load_iris
 
+import utils.transport
+import utils.session
 # Set the style for our plots
 plt.style.use('seaborn-v0_8-darkgrid')
 
